@@ -1,0 +1,151 @@
+:root {
+    --bg-color: #f0f4f8;
+    --card-bg: #ffffff;
+    --primary-color: #3a86ff;
+    --text-color: #2b2d42;
+    --text-light: #8d99ae;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 800px;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+header p {
+    color: var(--text-light);
+}
+
+/* Search Form styling */
+#search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#city-input:focus {
+    border-color: var(--primary-color);
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+/* Error message styling */
+.error-message {
+    color: #ef4444;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE GRID SYSTEM */
+.results-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 column on mobile */
+    gap: 20px;
+}
+
+/* Tablet and Desktop Layout */
+@media (min-width: 600px) {
+    .results-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 equal columns on larger screens */
+    }
+}
+
+
+.card {
+    background: linear-gradient(135deg, #3a86ff, #00b4d8);
+    color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 5px;
+}
+
+.card-primary {
+    background: linear-gradient(135deg, #3a86ff, #00b4d8);
+    color: white;
+    border: none;
+}
+
+.card-primary h2 {
+    font-size: 1.5rem;
+    text-transform: capitalize;
+}
+
+.temp-display {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.card-stat {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.hidden {
+    display: none !important;
+}

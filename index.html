@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Weather Info</h1>
+            <p>Get instant updates on any city</p>
+        </header>
+
+        <form id="search-form">
+            <input type="text" id="city-input" placeholder="Enter city name..." required>
+            <button type="submit">Search</button>
+        </form>
+
+        <div id="error-message" class="error-message hidden">City not found. Please try again.</div>
+
+        <div id="results-container" class="results-grid hidden">
+            <!-- Card 1: Core Info -->
+            <div class="card card-primary">
+                <h2 id="city-name">City Name</h2>
+                <div class="temp-display"><span id="temp">--</span>°C</div>
+                <p>🌧️ Rain Chance: <span id="rain-chance">--</span>%</p>
+            </div>
+
+            <div class="card">
+                <h3>Temperature Details</h3>
+                <div class="card-stat">💧 Humidity: <span id="humidity">--</span>%</div>
+                <div class="card-stat">📈 Max Temp: <span id="max-temp">--</span>°C</div>
+                <div class="card-stat">📉 Min Temp: <span id="min-temp">--</span>°C</div>
+            </div>
+
+
+            <div class="card">
+                <h3>Wind & Condition</h3>
+                <div class="card-stat">💨 Wind Speed: <span id="wind-speed">--</span> km/h</div>
+                <div class="card-stat">☁️ Condition: <span id="condition">--</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
